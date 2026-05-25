@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artigo de Grife - Especialistas em Lacoste Premium em Brasília. Camisetas, Polos, Bermudas e Acessórios 100% Originais.">
+    <title>Artigo de Grife | Lacoste Premium</title>
+    <link rel="icon" type="image/png" href="img/logo artigodegrife oficial.png">
+    <link rel="preload" href="img/logo artigodegrife oficial.png" as="image" fetchpriority="high">
+    <!-- Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts (new stack) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="style.css?v=1.0.3">
+    <link rel="stylesheet" href="premium-upgrades.css">
+    <!-- Deferred CSS for Icons & Animations -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" href="https://unpkg.com/aos@2.3.1/dist/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"></noscript>
+    <!-- Import map for Three.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script>
+</head>
+
+<body>
+    <!-- Premium Loader -->
+    <div id="premium-loader">
+      <div class="loader-bg"></div>
+      <div class="loader-ring">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle class="loader-ring-outer" cx="60" cy="60" r="54"
+            stroke="url(#goldGrad1)" stroke-width="1.5" stroke-dasharray="6 4" stroke-linecap="round"/>
+          <circle class="loader-ring-inner" cx="60" cy="60" r="44"
+            stroke="url(#goldGrad2)" stroke-width="0.8" stroke-dasharray="3 8" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="goldGrad1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFD700"/>
+              <stop offset="50%" stop-color="#FFF8DC"/>
+              <stop offset="100%" stop-color="#D4A017"/>
+            </linearGradient>
+            <linearGradient id="goldGrad2" x1="120" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFD700" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#D4A017" stop-opacity="0.6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="loader-logo-wrap">
+          <img src="img/logo artigodegrife oficial.png" alt="AG">
+        </div>
+      </div>
+      <div class="loader-wordmark">Artigo de Grife</div>
+      <div class="loader-progress-bar">
+        <div class="loader-progress-fill"></div>
+      </div>
+      <p class="loader-tagline">Estilo &nbsp;·&nbsp; Exclusividade &nbsp;·&nbsp; Excelência</p>
+      <div class="loader-curtain"></div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+
+
+    <div id="particles-js"></div>
+    <header class="header">
+        <div class="header-top">
+            <a href="#" class="logo-container">
+                <img src="img/logo artigodegrife oficial.png" alt="AG Logo" class="ag-logo">
+            </a>
+            <div class="search-box">
+                <input type="text" placeholder="O que você está buscando?">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="user-cart-area">
+                <a href="https://www.instagram.com/artigodegrife061?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    target="_blank" class="nav-social-link" title="Siga-nos no Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@artigodegrife01?is_from_webapp=1&sender_device=pc" target="_blank"
+                    class="nav-social-link" title="Siga-nos no TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <!-- Removed login area -->
+                <div class="favorites-icon" id="openFavoritesBtn" style="cursor: pointer; position: relative; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); transition: all 0.3s; margin-right: 10px;">
+                    <i class="fa-solid fa-heart" style="color: #fff; font-size: 1.1rem; transition: color 0.3s;"></i>
+                    <span class="favorites-count" id="favoritesCount" style="position: absolute; top: -5px; right: -5px; background: var(--primary-color); color: #000; font-size: 0.7rem; font-weight: bold; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">0</span>
+                </div>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="categories-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+                <span>MENU</span>
+            </div>
+            <ul class="bottom-nav-links desktop-only" id="desktopNav">
+                <li><a href="#inicio"><i class="fa-solid fa-house" style="margin-right:8px;"></i>INÍCIO</a></li>
+                <li><a href="#produtos" class="nav-filter-link" data-filter="lancamentos"><i class="fa-solid fa-rocket" style="margin-right:8px;"></i>LANÇAMENTOS</a></li>
+                <li><a href="#produtos" class="nav-filter-link" data-filter="oferta"><i class="fa-solid fa-tag" style="margin-right:8px;"></i>OFERTAS</a></li>
+                <li><a href="#produtos" class="nav-filter-link" data-filter="maisVendido"><i class="fa-solid fa-fire" style="margin-right:8px;"></i>MAIS VENDIDOS</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="gradient-canvas"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container" style="text-align: center;">
+                <img src="img/logo artigodegrife oficial.png" alt="Artigo de Grife Logo"
+                    style="width: 300px; opacity: 0.9; filter: drop-shadow(0 0 20px rgba(255,215,0,0.2));">
+            </div>
+        </div>
+        <a href="#produtos" class="scroll-down-indicator"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+      <div class="trust-bar-track" id="trustTrack">
+        <div class="trust-item"><i class="fa-solid fa-shield-halved"></i> 100% Original</div>
+        <div class="trust-item"><i class="fa-solid fa-truck-fast"></i> Frete Expresso</div>
+        <div class="trust-item"><i class="fa-solid fa-rotate-left"></i> Troca em 7 Dias</div>
+        <div class="trust-item"><i class="fa-solid fa-crown"></i> Atendimento VIP</div>
+        <div class="trust-item"><i class="fa-solid fa-lock"></i> Pagamento Seguro</div>
+        <div class="trust-item"><i class="fa-brands fa-pix"></i> Pagamento via PIX</div>
+        <div class="trust-item"><i class="fa-solid fa-star"></i> +1000 Clientes</div>
+        <div class="trust-item"><i class="fa-solid fa-certificate"></i> Garantia Total</div>
+        <!-- Duplicate for seamless loop -->
+        <div class="trust-item"><i class="fa-solid fa-shield-halved"></i> 100% Original</div>
+        <div class="trust-item"><i class="fa-solid fa-truck-fast"></i> Frete Expresso</div>
+        <div class="trust-item"><i class="fa-solid fa-rotate-left"></i> Troca em 7 Dias</div>
+        <div class="trust-item"><i class="fa-solid fa-crown"></i> Atendimento VIP</div>
+        <div class="trust-item"><i class="fa-solid fa-lock"></i> Pagamento Seguro</div>
+        <div class="trust-item"><i class="fa-brands fa-pix"></i> Pagamento via PIX</div>
+        <div class="trust-item"><i class="fa-solid fa-star"></i> +1000 Clientes</div>
+        <div class="trust-item"><i class="fa-solid fa-certificate"></i> Garantia Total</div>
+      </div>
+    </div>
+
+    <!-- Sobre Nós Section -->
+    <div class="section-divider" data-aos="fade-in"></div>
+    <section class="about-section" id="sobre">
+        <div class="about-container">
+            <div class="about-content">
+                <h2 class="section-title" style="margin: 0 0 2rem 0; text-align: left;" data-aos="fade-right">
+                    Especialistas em Lacoste</h2>
+
+                <div class="visual-features mobile-horizontal-scroll">
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fa-solid fa-crown"></i>
+                        <h4>Luxo Urbano</h4>
+                        <p>A conexão definitiva entre a sofisticação das grandes grifes e o dinamismo da cultura urbana.</p>
+                    </div>
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fa-solid fa-gem"></i>
+                        <h4>Exclusividade</h4>
+                        <p>Uma curadoria minuciosa que reúne apenas as coleções mais desejadas e edições cobiçadas.</p>
+                    </div>
+                </div>
+
+                <div class="flagship-card mobile-compact-card" style="margin-top: 1.5rem;" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <div class="flagship-image"
+                        style="width: 90px; height: 90px; overflow: hidden; border-radius: 50%; background: #fff; padding: 0; flex-shrink: 0;">
+                        <img src="img/logo lacoste.jpg" alt="Lacoste" loading="lazy"
+                            style="width: 100%; height: 100%; object-fit: contain; transform: scale(1.15); background: #fff;">
+                    </div>
+                    <div class="flagship-info">
+                        <h4>O Legado do Crocodilo</h4>
+                        <p>Como autoridade na marca francesa, entregamos uma seleção impecável de peças importadas com a autenticidade absoluta do icônico crocodilo.</p>
+                    </div>
+                </div>
+
+                <div class="about-stats mobile-horizontal-scroll" style="margin-top: 2rem;">
+                    <div class="stat" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="fa-solid fa-box-open"
+                                style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 5px;"></i><br>+1000
+                        </h3>
+                        <span>Envios Premium</span>
+                    </div>
+                    <div class="stat" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="fa-solid fa-certificate"
+                                style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 5px;"></i><br>100%
+                        </h3>
+                        <span>Original Garantido</span>
+                    </div>
+                    <div class="stat" data-aos="fade-up" data-aos-delay="300">
+                        <h3><i class="fa-solid fa-headset"
+                                style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 5px;"></i><br>24h
+                        </h3>
+                        <span>Assessoria VIP Individual</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-banner desktop-only-collage" data-aos="fade-left" data-aos-duration="1000"
+                style="position: relative; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                <img src="img/img sobre nos.png" alt="Artigo de Grife Premium" loading="lazy"
+                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px; box-shadow: 0 15px 40px rgba(0,0,0,0.6); max-height: 600px;">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Products Section -->
+    <div class="section-divider" data-aos="fade-in"></div>
+    <section class="products-section" id="produtos">
+        <h2 class="section-title" data-aos="fade-up">Nossos Produtos</h2>
+
+        <div class="shop-layout">
+            <!-- Filters Sidebar (Desktop) -->
+            <aside class="filters-sidebar" id="desktopFiltersSidebar" data-aos="fade-right">
+                <div class="filter-group categories-group">
+                    <h3>CATEGORIAS</h3>
+                    <ul class="sidebar-categories" id="sidebarCategories">
+                        <li><a href="#" data-filter="all" class="sidebar-cat-link active">TODAS AS PEÇAS</a></li>
+                        <li><a href="#" data-filter="camisetas,polos" class="sidebar-cat-link">CAMISETAS / POLOS</a>
+                        </li>
+                        <li><a href="#" data-filter="bermudas" class="sidebar-cat-link">SHORTS / BERMUDAS</a></li>
+                        <li><a href="#" data-filter="acessorios" class="sidebar-cat-link">BONÉS / ACESSÓRIOS</a></li>
+                        <li><a href="#" data-filter="slide" class="sidebar-cat-link">TÊNIS / SLIDES</a></li>
+                        <li><a href="#" data-filter="kits" class="sidebar-cat-link">KITS</a></li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3>FILTRAR POR</h3>
+
+                    <div class="filter-subgroup">
+                        <h4>Cor</h4>
+                        <ul class="filter-list" id="colorFilters">
+                            <!-- Injected by JS -->
+                        </ul>
+                    </div>
+
+                    <div class="filter-subgroup">
+                        <h4>Tamanho</h4>
+                        <ul class="filter-list size-grid" id="sizeFilters">
+                            <!-- Injected by JS -->
+                        </ul>
+                    </div>
+
+                    <div class="filter-subgroup">
+                        <h4>Preço</h4>
+                        <div class="price-inputs">
+                            <div class="price-field">
+                                <span>R$</span>
+                                <input type="number" id="minPrice" placeholder="Mín">
+                            </div>
+                            <span style="color: #666;">-</span>
+                            <div class="price-field">
+                                <span>R$</span>
+                                <input type="number" id="maxPrice" placeholder="Máx">
+                            </div>
+                            <button id="btnApplyPrice" class="btn-apply-price"><i
+                                    class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Dynamic Product Grid -->
+            <div class="products-grid-container">
+                <div class="active-filters-bar" id="activeFiltersBar" style="display: none;">
+                    <div class="active-filters-list" id="activeFiltersList"></div>
+                    <button id="clearAllFilters" class="clear-filters-btn">Limpar Todos</button>
+                </div>
+                <div class="products-grid" id="productGrid">
+                    <!-- Products will be injected here by JS -->
+                </div>
+                <div id="paginationContainer" class="pagination-container" style="display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 35px; flex-wrap: wrap;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <div class="section-divider" data-aos="fade-in"></div>
+    <section class="contact-section" id="contato" style="position: relative; overflow: hidden; padding: 6rem 5% 8rem 5%;">
+        <!-- Background decorative glowing blur blobs -->
+        <div style="position: absolute; width: 300px; height: 300px; background: rgba(255, 215, 0, 0.04); filter: blur(80px); border-radius: 50%; top: 20%; left: -100px; pointer-events: none; z-index: 1;"></div>
+        <div style="position: absolute; width: 400px; height: 400px; background: rgba(255, 215, 0, 0.02); filter: blur(120px); border-radius: 50%; bottom: 10%; right: -150px; pointer-events: none; z-index: 1;"></div>
+
+        <div style="text-align: center; margin-bottom: 50px; position: relative; z-index: 2;">
+            <span style="font-size: 0.8rem; letter-spacing: 3px; color: var(--primary-color); font-weight: 700; text-transform: uppercase; margin-bottom: 10px; display: inline-block;">FALE CONOSCO</span>
+            <h2 class="section-title" data-aos="fade-up" style="margin-top: 0; font-size: 2.8rem; font-family: 'Outfit', sans-serif;">Entre em Contato</h2>
+            <div style="width: 50px; height: 2px; background: linear-gradient(90deg, transparent, var(--primary-color), transparent); margin: 0 auto;"></div>
+        </div>
+
+        <div class="contact-grid-container" data-aos="fade-up" style="position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1.8fr; gap: 40px; align-items: stretch;">
+            
+            <!-- Info Sidebar Card -->
+            <div class="contact-sidebar-card" style="background: rgba(12, 12, 12, 0.75); border: 1px solid rgba(255, 215, 0, 0.12); border-radius: 20px; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; backdrop-filter: blur(15px); box-shadow: 0 20px 50px rgba(0,0,0,0.6); position: relative; overflow: hidden;">
+                <!-- Decorative Gold Gradient Line on top -->
+                <div style="position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--primary-color), transparent);"></div>
+                
+                <div>
+                    <h3 style="font-size: 1.8rem; color: #fff; font-family: 'Outfit', sans-serif; font-weight: 700; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                        <span>Atendimento Exclusivo</span>
+                    </h3>
+                    <p style="color: #888; font-size: 0.95rem; line-height: 1.6; margin-bottom: 30px;">
+                        Tem alguma dúvida sobre nossas peças de grife, disponibilidade de estoque ou status do seu pedido? Envie uma mensagem e nossa assessoria responderá o mais breve possível.
+                    </p>
+
+                    <!-- Realtime Indicator -->
+                    <div style="display: flex; align-items: center; gap: 10px; background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34, 197, 94, 0.2); border-radius: 30px; padding: 8px 16px; width: fit-content; margin-bottom: 40px;">
+                        <span class="status-pulse-dot" style="width: 8px; height: 8px; border-radius: 50%; background: #22c55e; display: inline-block; box-shadow: 0 0 10px #22c55e; animation: pulse-green 1.5s infinite;"></span>
+                        <span style="font-size: 0.8rem; color: #22c55e; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Assessores Online</span>
+                    </div>
+
+                    <!-- Contact Channels -->
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <!-- Whatsapp Channel -->
+                        <a href="https://wa.me/5561993677151" target="_blank" class="contact-channel-item" style="display: flex; align-items: center; gap: 20px; text-decoration: none; padding: 15px 20px; border-radius: 12px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease;">
+                            <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(37, 211, 102, 0.1); border: 1px solid rgba(37, 211, 102, 0.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #25d366; font-size: 1.3rem;">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.75rem; color: #666; text-transform: uppercase; letter-spacing: 0.5px;">WhatsApp VIP</div>
+                                <div style="font-size: 1rem; color: #fff; font-weight: 600; margin-top: 2px;">(61) 99367-7151</div>
+                            </div>
+                        </a>
+
+                        <!-- Email Channel -->
+                        <a href="mailto:contato@artigodegrife.com.br" class="contact-channel-item" style="display: flex; align-items: center; gap: 20px; text-decoration: none; padding: 15px 20px; border-radius: 12px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease;">
+                            <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(255, 215, 0, 0.1); border: 1px solid rgba(255, 215, 0, 0.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--primary-color); font-size: 1.2rem;">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.75rem; color: #666; text-transform: uppercase; letter-spacing: 0.5px;">E-mail Corporativo</div>
+                                <div style="font-size: 0.95rem; color: #fff; font-weight: 600; margin-top: 2px; word-break: break-all;">contato@artigodegrife.com.br</div>
+                            </div>
+                        </a>
+
+                        <!-- Location Channel -->
+                        <div class="contact-channel-item-static" style="display: flex; align-items: center; gap: 20px; padding: 15px 20px; border-radius: 12px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+                            <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #aaa; font-size: 1.2rem;">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.75rem; color: #666; text-transform: uppercase; letter-spacing: 0.5px;">Sede Central</div>
+                                <div style="font-size: 1rem; color: #fff; font-weight: 600; margin-top: 2px;">Brasília, DF</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer of Card: Social Networks -->
+                <div style="margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px; display: flex; align-items: center; justify-content: space-between;">
+                    <span style="font-size: 0.8rem; color: #555; text-transform: uppercase; letter-spacing: 1px;">Siga-nos</span>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="https://www.instagram.com/artigodegrife061?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #aaa; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;" class="contact-social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/5561993677151" target="_blank" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #aaa; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;" class="contact-social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Card -->
+            <div class="contact-form-card" style="background: rgba(12, 12, 12, 0.65); border: 1px solid rgba(255, 215, 0, 0.1); border-radius: 20px; padding: 40px; backdrop-filter: blur(15px); box-shadow: 0 20px 50px rgba(0,0,0,0.6); position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center;">
+                <div style="position: absolute; top: 0; right: 0; width: 150px; height: 150px; background: linear-gradient(135deg, rgba(255,215,0,0.05), transparent); border-radius: 0 0 0 150px; pointer-events: none;"></div>
+                
+                <form id="storefrontContactForm" class="contact-form" onsubmit="event.preventDefault();" style="display: flex; flex-direction: column; gap: 20px;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;" class="form-row-mobile">
+                        <div class="form-group-custom" style="position: relative;">
+                            <span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #555; pointer-events: none; transition: color 0.3s;"><i class="fa-solid fa-user"></i></span>
+                            <input type="text" id="contactName" required maxlength="60" placeholder="Seu Nome Completo" style="width: 100%; padding: 16px 16px 16px 45px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; color: #fff; font-size: 0.95rem; outline: none; transition: all 0.3s ease; box-sizing: border-box;">
+                        </div>
+                        <div class="form-group-custom" style="position: relative;">
+                            <span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #555; pointer-events: none; transition: color 0.3s;"><i class="fa-solid fa-envelope"></i></span>
+                            <input type="email" id="contactEmail" required maxlength="80" placeholder="Seu E-mail" style="width: 100%; padding: 16px 16px 16px 45px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; color: #fff; font-size: 0.95rem; outline: none; transition: all 0.3s ease; box-sizing: border-box;">
+                        </div>
+                    </div>
+
+                    <div class="form-group-custom" style="position: relative;">
+                        <span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #555; pointer-events: none; transition: color 0.3s;"><i class="fa-solid fa-circle-info"></i></span>
+                        <input type="text" id="contactSubject" maxlength="100" placeholder="Assunto da Mensagem" style="width: 100%; padding: 16px 16px 16px 45px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; color: #fff; font-size: 0.95rem; outline: none; transition: all 0.3s ease; box-sizing: border-box;">
+                    </div>
+
+                    <div class="form-group-custom" style="position: relative;">
+                        <span style="position: absolute; left: 16px; top: 20px; color: #555; pointer-events: none; transition: color 0.3s;"><i class="fa-solid fa-comment-dots"></i></span>
+                        <textarea id="contactMessage" rows="5" required maxlength="1000" placeholder="Como podemos ajudar você? Escreva aqui..." style="width: 100%; padding: 16px 16px 16px 45px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; color: #fff; font-size: 0.95rem; outline: none; transition: all 0.3s ease; resize: none; box-sizing: border-box; font-family: inherit;"></textarea>
+                    </div>
+
+                    <button type="submit" id="btnSubmitContact" class="btn" style="width: 100%; padding: 18px; border-radius: 12px; background: linear-gradient(135deg, #FFD700, #D4A017); color: #000; font-weight: 700; font-size: 1rem; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(255, 215, 0, 0.25); text-transform: uppercase; letter-spacing: 1px;">
+                        <span>Enviar Mensagem</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <div class="section-divider" data-aos="fade-in"></div>
+    <section class="testimonials-section" id="depoimentos">
+      <h2 class="section-title" data-aos="fade-up">Feedback Dos Nossos Clientes</h2>
+      
+      <!-- Google Reviews Style Visual Summary -->
+      <div class="reviews-summary-dashboard" data-aos="fade-up" style="max-width: 1000px; margin: 0 auto 40px auto; background: rgba(15, 15, 15, 0.65); border: 1px solid rgba(255, 215, 0, 0.15); border-radius: 16px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); backdrop-filter: blur(10px);">
+        <div class="summary-grid-layout" style="display: grid; grid-template-columns: 1.2fr 2fr 1.5fr; gap: 30px; align-items: center;">
+          <div style="text-align: center; border-right: 1px solid rgba(255,255,255,0.05); padding-right: 20px;" class="summary-left-col">
+            <h3 style="font-size: 3.8rem; color: #fff; margin-bottom: 2px; font-family: 'Outfit', sans-serif; font-weight: 700;" id="avgReviewsRating">5.0</h3>
+            <div id="avgReviewsStars" style="font-size: 1.4rem; color: var(--primary-color); margin-bottom: 10px;">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p style="color: #888; font-size: 0.9rem;" id="totalReviewsCount">Com base em 3 avaliações</p>
+            <div style="margin-top: 15px; display: flex; align-items: center; justify-content: center; gap: 8px; color: #aaa; font-size: 0.75rem; letter-spacing: 0.5px; text-transform: uppercase;">
+              <i class="fa-solid fa-circle-check" style="color:#22c55e;"></i> Sistema Auditado
+            </div>
+          </div>
+          
+          <div style="display: flex; flex-direction: column; gap: 8px; border-right: 1px solid rgba(255,255,255,0.05); padding-right: 20px;" class="summary-bars-col">
+            <!-- 5 Stars Bar -->
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: #aaa;">
+              <span style="width: 70px; text-align: right;">5 estrelas</span>
+              <div style="flex: 1; height: 8px; background: #222; border-radius: 4px; overflow: hidden; border: 1px solid #333;">
+                <div id="bar5Stars" style="height: 100%; background: var(--primary-color); width: 100%; border-radius: 4px; transition: width 0.8s ease;"></div>
+              </div>
+              <span style="width: 45px;" id="percent5Stars">100%</span>
+            </div>
+            <!-- 4 Stars Bar -->
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: #aaa;">
+              <span style="width: 70px; text-align: right;">4 estrelas</span>
+              <div style="flex: 1; height: 8px; background: #222; border-radius: 4px; overflow: hidden; border: 1px solid #333;">
+                <div id="bar4Stars" style="height: 100%; background: var(--primary-color); width: 0%; border-radius: 4px; transition: width 0.8s ease;"></div>
+              </div>
+              <span style="width: 45px;" id="percent4Stars">0%</span>
+            </div>
+            <!-- 3 Stars Bar -->
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: #aaa;">
+              <span style="width: 70px; text-align: right;">3 estrelas</span>
+              <div style="flex: 1; height: 8px; background: #222; border-radius: 4px; overflow: hidden; border: 1px solid #333;">
+                <div id="bar3Stars" style="height: 100%; background: var(--primary-color); width: 0%; border-radius: 4px; transition: width 0.8s ease;"></div>
+              </div>
+              <span style="width: 45px;" id="percent3Stars">0%</span>
+            </div>
+            <!-- 2 Stars Bar -->
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: #aaa;">
+              <span style="width: 70px; text-align: right;">2 estrelas</span>
+              <div style="flex: 1; height: 8px; background: #222; border-radius: 4px; overflow: hidden; border: 1px solid #333;">
+                <div id="bar2Stars" style="height: 100%; background: var(--primary-color); width: 0%; border-radius: 4px; transition: width 0.8s ease;"></div>
+              </div>
+              <span style="width: 45px;" id="percent2Stars">0%</span>
+            </div>
+            <!-- 1 Star Bar -->
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: #aaa;">
+              <span style="width: 70px; text-align: right;">1 estrela</span>
+              <div style="flex: 1; height: 8px; background: #222; border-radius: 4px; overflow: hidden; border: 1px solid #333;">
+                <div id="bar1Stars" style="height: 100%; background: var(--primary-color); width: 0%; border-radius: 4px; transition: width 0.8s ease;"></div>
+              </div>
+              <span style="width: 45px;" id="percent1Stars">0%</span>
+            </div>
+          </div>
+          
+          <div style="text-align: center; padding-left: 10px;" class="summary-right-col">
+            <p style="color: #bbb; font-size: 0.9rem; line-height: 1.5; margin-bottom: 20px;">Sua opinião é fundamental para nós. Avalie sua experiência de compra!</p>
+            <button class="btn" id="btnOpenReviewModal" style="background: var(--primary-color); color: #000; font-weight: 800; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(255,215,0,0.2); font-size: 0.9rem;">
+              <i class="fa-regular fa-star"></i> Avaliar Loja
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonials Grid (Dynamic container) -->
+      <div class="testimonials-grid" id="dynamicReviewsContainer">
+        <!-- Dyn reviews list injected by JS -->
+      </div>
+    </section>
+
+    <!-- Review Submission Modal -->
+    <div id="reviewModal" class="modal-overlay" style="z-index: 10010;">
+        <div class="modal-content" style="max-width: 500px; text-align: center; padding: 40px; background: #0c0c0c; border: 1px solid rgba(255,255,255,0.05); position: relative; border-radius: 8px; box-shadow: 0 20px 50px rgba(0,0,0,0.9);">
+            <button class="modal-close" id="closeReviewModalBtn" style="position: absolute; top: 15px; right: 15px; background: none; border: none; color: #fff; font-size: 1.2rem; cursor: pointer; transition: 0.3s;"><i class="fa-solid fa-xmark"></i></button>
+            
+            <form id="reviewForm" onsubmit="event.preventDefault();" style="margin-top: 10px;">
+                <!-- Name -->
+                <div style="margin-bottom: 20px;">
+                    <input type="text" id="reviewAuthorName" required placeholder="Seu Nome" maxlength="50"
+                        style="width: 100%; padding: 15px; background: #111; border: 1px solid #222; color: #fff; border-radius: 4px; font-size: 0.95rem; outline: none; transition: border-color 0.3s;" onfocus="this.style.borderColor='var(--primary-color)'" onblur="this.style.borderColor='#222'">
+                </div>
+                
+                <!-- Rating Select Stars -->
+                <div style="margin-bottom: 25px; display: flex; justify-content: center; gap: 12px; font-size: 2rem; color: #ccc;" id="modalRatingStars">
+                    <i class="fa-regular fa-star star-btn" data-value="1" style="cursor: pointer; transition: transform 0.2s;"></i>
+                    <i class="fa-regular fa-star star-btn" data-value="2" style="cursor: pointer; transition: transform 0.2s;"></i>
+                    <i class="fa-regular fa-star star-btn" data-value="3" style="cursor: pointer; transition: transform 0.2s;"></i>
+                    <i class="fa-regular fa-star star-btn" data-value="4" style="cursor: pointer; transition: transform 0.2s;"></i>
+                    <i class="fa-regular fa-star star-btn" data-value="5" style="cursor: pointer; transition: transform 0.2s;"></i>
+                </div>
+                <input type="hidden" id="reviewRatingValue" value="0">
+
+                <!-- Comment Text -->
+                <div style="margin-bottom: 25px;">
+                    <textarea id="reviewCommentText" required rows="5" placeholder="Conte-nos como foi sua experiência..." maxlength="250"
+                        style="width: 100%; padding: 15px; background: #111; border: 1px solid #222; color: #fff; border-radius: 4px; font-size: 0.95rem; resize: none; outline: none; transition: border-color 0.3s;" onfocus="this.style.borderColor='var(--primary-color)'" onblur="this.style.borderColor='#222'"></textarea>
+                </div>
+                
+                <button type="submit" class="btn" id="btnSubmitReview" style="width: 100%; padding: 16px; background: var(--primary-color); color: #000; font-weight: 800; font-size: 1rem; border: none; border-radius: 4px; cursor: pointer; transition: 0.3s; text-transform: uppercase; letter-spacing: 1px;">
+                    Enviar Avaliação
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- New Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand" data-aos="fade-up" data-aos-delay="100">
+                <img src="img/logo artigodegrife oficial.png" alt="AG Logo" class="footer-logo">
+                <p><i class="fa-solid fa-location-dot" style="color: var(--primary-color); margin-right: 5px;"></i> A
+                    marca de quem respira o estilo urbano de Brasília. Qualidade excepcional, design exclusivo.</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/artigodegrife061?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/5561993677151" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.tiktok.com/@artigodegrife01?is_from_webapp=1&sender_device=pc"
+                        target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-col" data-aos="fade-up" data-aos-delay="300">
+                <h3><i class="fa-regular fa-circle-question"
+                        style="color: var(--primary-color); margin-right: 5px;"></i> AJUDA</h3>
+                <ul>
+                    <li><a href="#" id="btnTrackOrder"><i class="fa-solid fa-box"
+                                style="font-size: 0.7rem; margin-right: 5px; color: var(--text-muted);"></i> Rastrear
+                            Pedido</a></li>
+                    <li><a href="#" id="btnReturns"><i class="fa-solid fa-arrow-right-arrow-left"
+                                style="font-size: 0.7rem; margin-right: 5px; color: var(--text-muted);"></i> Trocas e
+                            Devoluções</a></li>
+                    <li><a href="#" id="btnHelpContact"><i class="fa-regular fa-comment-dots"
+                                style="font-size: 0.7rem; margin-right: 5px; color: var(--text-muted);"></i> Fale
+                            Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="400">
+                <h3><i class="fa-regular fa-paper-plane" style="color: var(--primary-color); margin-right: 5px;"></i>
+                    NEWSLETTER</h3>
+                <p>Receba ofertas exclusivas e acesso antecipado a drops.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="premium-payment-section" data-aos="fade-up" data-aos-offset="0">
+            <h3 class="payment-title">Meios de pagamento</h3>
+            <div class="premium-payment-cards">
+                <div class="premium-card visa">
+                    <i class="fa-brands fa-cc-visa"></i>
+                </div>
+                <div class="premium-card mastercard">
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <span>mastercard</span>
+                </div>
+                <div class="premium-card amex">
+                    <i class="fa-brands fa-cc-amex"></i>
+                </div>
+                <div class="premium-card bradesco">
+                    Bradesco
+                </div>
+                <div class="premium-card elo">
+                    <span>e</span><span>l</span><span>o</span>
+                </div>
+                <div class="premium-card pix">
+                    <i class="fa-brands fa-pix"></i> pix
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <p>&copy; 2026 Artigo de Grife061. Todos os direitos reservados. CNPJ: 00.000.000/0001-00.</p>
+            <div class="secure-badge" style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                <span id="secretAdminTrigger" style="cursor: pointer; user-select: none;" onclick="handleSecretAdminClick()" title="Ambiente Seguro">
+                    <i class="fa-solid fa-lock" style="color: #00ff00;"></i> Ambiente 100% Seguro
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Secret Admin Login Modal -->
+    <div id="secretAdminModal" class="modal-overlay" style="z-index: 10010;">
+        <div class="modal-content" style="max-width: 400px; text-align: center; padding: 40px; background: #0c0c0c; border: 1px solid rgba(255,215,0,0.3); border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,0.9);">
+            <button type="button" class="modal-close" onclick="closeSecretAdminModal()" style="position: absolute; top: 15px; right: 15px; background: none; border: none; color: #fff; font-size: 1.2rem; cursor: pointer; transition: 0.3s;"><i class="fa-solid fa-xmark"></i></button>
+            
+            <i class="fa-solid fa-shield-halved" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 20px;"></i>
+            <h3 style="color: #fff; margin-bottom: 20px; font-family: 'Outfit', sans-serif;">Acesso Restrito</h3>
+            
+            <form id="secretAdminForm" onsubmit="handleSecretAdminLogin(event)" style="display: flex; flex-direction: column; gap: 15px;">
+                <div style="position: relative;">
+                    <i class="fa-solid fa-user" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #666;"></i>
+                    <input type="text" id="adminUser" required placeholder="Usuário" 
+                        style="width: 100%; padding: 15px 15px 15px 45px; background: #111; border: 1px solid #333; color: #fff; border-radius: 8px; outline: none; transition: 0.3s; box-sizing: border-box;">
+                </div>
+                <div style="position: relative;">
+                    <i class="fa-solid fa-key" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #666;"></i>
+                    <input type="password" id="adminPass" required placeholder="Senha" 
+                        style="width: 100%; padding: 15px 15px 15px 45px; background: #111; border: 1px solid #333; color: #fff; border-radius: 8px; outline: none; transition: 0.3s; box-sizing: border-box;">
+                </div>
+                <button type="submit" class="btn" style="width: 100%; padding: 15px; background: linear-gradient(135deg, #FFD700, #D4A017); color: #000; font-weight: 700; border: none; border-radius: 8px; cursor: pointer; margin-top: 10px; text-transform: uppercase;">Acessar Painel</button>
+                <div id="adminLoginError" style="color: #ff3333; font-size: 0.85rem; margin-top: 10px; display: none;">Credenciais inválidas.</div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="modal-main-content">
+                    <div class="modal-image-container">
+                        <div class="modal-gallery-layout">
+                            <div class="modal-thumbnails" id="modalProductThumbnails"></div>
+                            <div class="modal-main-image-wrapper">
+                                <img src="" alt="Produto" id="modalProductImage">
+                                <button type="button" class="gallery-nav-btn prev-btn" id="btnPrevGalleryImage" aria-label="Imagem anterior">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </button>
+                                <button type="button" class="gallery-nav-btn next-btn" id="btnNextGalleryImage" aria-label="Próxima imagem">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-info">
+                        <div class="modal-breadcrumbs" id="modalBreadcrumbs">Início > Categoria > Nome do Produto</div>
+                        <h2 class="modal-title" id="modalProductTitle">Nome do Produto</h2>
+
+                        <div class="modal-price" id="modalProductPrice">R$ 0,00</div>
+                        <p id="modalProductDesc" class="modal-description"
+                            style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin: 10px 0;"></p>
+                        <div class="modal-installments" id="modalInstallments">12 x de R$ 0,00</div>
+                        <a href="#" class="modal-details-link" id="modalDetailsLink">Ver mais detalhes</a>
+                        <div id="installmentsTableContainer" style="display: none; margin-top: 15px; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,215,0,0.1); border-radius: 8px; padding: 15px; font-size: 0.9rem;">
+                            <!-- Injected by JS -->
+                        </div>
+
+                        <div class="modal-size-section">
+                            <span class="size-label">Tamanho: <strong id="selectedSizeLabel">M</strong></span>
+                            <div class="size-selector">
+                                <button class="size-btn disabled" disabled>G</button>
+                                <button class="size-btn active">M</button>
+                            </div>
+                        </div>
+
+                        <div class="stock-alert">Atenção, última peça!</div>
+
+                        <div class="purchase-actions">
+                            <div class="quantity-selector">
+                                <button id="btnDecreaseQty"><i class="fa-solid fa-chevron-left"></i></button>
+                                <input type="text" id="inputQty" value="1" readonly>
+                                <button id="btnIncreaseQty"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                            <button class="btn-comprar" id="modalBtnComprar">COMPRAR</button>
+                        </div>
+
+                        <div class="shipping-calculator">
+                            <div class="shipping-title">
+                                <i class="fa-solid fa-truck"></i> Meios de envio
+                            </div>
+                            <div class="shipping-input-group" id="shippingInputGroup">
+                                <input type="text" placeholder="Seu CEP" id="inputCep" maxlength="9">
+                                <button class="btn-calcular" id="btnCalcularCep">CALCULAR</button>
+                            </div>
+                            <a href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank"
+                                class="dont-know-cep" id="dontKnowCep">Não sei meu CEP</a>
+
+                            <div class="shipping-results" id="shippingResults" style="display: none;">
+                                <div class="shipping-results-header">
+                                    <span>Entregas para o CEP: <strong id="resultCepText"></strong></span>
+                                    <button id="btnAlterarCep" class="btn-alterar-cep">ALTERAR CEP</button>
+                                </div>
+
+                                <div class="shipping-success-banner">
+                                    <i class="fa-solid fa-triangle-exclamation"></i> Calcule o frete para sua região!
+                                </div>
+
+                                <div class="shipping-category-title">
+                                    <i class="fa-solid fa-truck-fast"></i> Envio a domicílio
+                                </div>
+                                <div class="shipping-options">
+                                    <div class="shipping-card">
+                                        <div class="shipping-card-info">
+                                            <span class="shipping-method-name">Nuvem Envio Correios SEDEX</span>
+                                            <span class="shipping-method-time">Chega entre 2 e 4 dias úteis</span>
+                                        </div>
+                                        <div class="shipping-card-price">R$ 11,81</div>
+                                    </div>
+                                    <div class="shipping-card">
+                                        <div class="shipping-card-info">
+                                            <span class="shipping-method-name">Nuvem Envio - Jadlog Rápido</span>
+                                            <span class="shipping-method-time">Chega entre 4 e 6 dias úteis</span>
+                                        </div>
+                                        <div class="shipping-card-price">R$ 23,61</div>
+                                    </div>
+                                    <div class="shipping-card">
+                                        <div class="shipping-card-info">
+                                            <span class="shipping-method-name">Via MotoBoy (Chame no Whatsapp)</span>
+                                            <span class="shipping-method-time">Chega hoje (Somente Brasília)</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="shipping-category-title mt-3">
+                                    <i class="fa-solid fa-location-dot"></i> Retirar em
+                                </div>
+                                <div class="shipping-options">
+                                    <div class="shipping-card">
+                                        <div class="shipping-card-info">
+                                            <span class="shipping-method-name">Brasília - Loja Física</span>
+                                            <span class="shipping-method-time">Retirada a partir de amanhã</span>
+                                            <ul class="pickup-details">
+                                                <li>Segunda a sábado, das 09:00 às 18:00</li>
+                                            </ul>
+                                        </div>
+                                        <div class="shipping-card-price" style="color: #e63946;">Grátis</div>
+                                    </div>
+                                </div>
+
+                                <div class="shipping-footer-note">
+                                    O prazo de entrega <strong>não contabiliza feriados</strong>.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-similar-products">
+                    <h3>Produtos similares</h3>
+                    <div class="similar-products-carousel" id="similarProductsCarousel">
+                        <!-- Similar products injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal-overlay" style="z-index: 10001;">
+        <div class="modal-content checkout-modal-content" style="max-width: 1000px; padding: 0;">
+            <div class="checkout-header"
+                style="background: #111; padding: 25px; border-bottom: 1px solid #222; display: flex; justify-content: space-between; align-items: center; border-radius: 12px 12px 0 0;">
+                <div>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 5px;"><i class="fa-solid fa-lock"
+                            style="color: var(--primary-color); margin-right: 10px;"></i>Pagamento Seguro</h2>
+                    <p style="color: #888; font-size: 0.9rem;">Complete seus dados abaixo para finalizar sua compra.</p>
+                </div>
+                <button class="modal-close" id="closeCheckoutBtn"
+                    style="position: static; transform: none; width: 40px; height: 40px;"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <div class="checkout-body"
+                style="display: grid; grid-template-columns: 1fr 380px; padding: 25px; gap: 30px; max-height: 80vh; overflow-y: auto;">
+                <div class="checkout-form-section">
+                    <form id="checkoutForm">
+                        <!-- Identificação -->
+                        <div class="checkout-step">
+                            <h3
+                                style="margin-bottom: 15px; font-size: 1.1rem; padding-bottom: 10px; border-bottom: 1px solid #333;">
+                                <i class="fa-regular fa-id-card"
+                                    style="margin-right: 8px; color: var(--primary-color);"></i> 1. Dados Pessoais
+                            </h3>
+                            <div class="form-group-row">
+                                <div class="form-group flex-2">
+                                    <label>Nome Completo</label>
+                                    <input type="text" id="chkName" required placeholder="Ex: João da Silva">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label>CPF</label>
+                                    <input type="text" id="chkCpf" required placeholder="000.000.000-00" maxlength="14">
+                                </div>
+                            </div>
+                            <div class="form-group-row">
+                                <div class="form-group flex-1">
+                                    <label>E-mail</label>
+                                    <input type="email" id="chkEmail" required placeholder="joao@email.com">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label>Telefone / WhatsApp</label>
+                                    <input type="text" id="chkPhone" required placeholder="(11) 99999-9999"
+                                        maxlength="15">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Entrega -->
+                        <div class="checkout-step" style="margin-top: 30px;">
+                            <h3
+                                style="margin-bottom: 15px; font-size: 1.1rem; padding-bottom: 10px; border-bottom: 1px solid #333;">
+                                <i class="fa-solid fa-truck-fast"
+                                    style="margin-right: 8px; color: var(--primary-color);"></i> 2. Endereço de Entrega
+                            </h3>
+                            <div class="form-group-row">
+                                <div class="form-group flex-1">
+                                    <label>CEP</label>
+                                    <input type="text" id="chkCep" required placeholder="00000-000" maxlength="9">
+                                </div>
+                                <div class="form-group flex-2">
+                                    <label>Endereço</label>
+                                    <input type="text" id="chkAddress" required placeholder="Rua, Avenida...">
+                                </div>
+                            </div>
+                            <div class="form-group-row">
+                                <div class="form-group flex-1">
+                                    <label>Número</label>
+                                    <input type="text" id="chkNumber" required placeholder="123">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label>Complemento</label>
+                                    <input type="text" id="chkComplement" placeholder="Apt, Sala (Opcional)">
+                                </div>
+                            </div>
+                            <div class="form-group-row">
+                                <div class="form-group flex-1">
+                                    <label>Bairro</label>
+                                    <input type="text" id="chkBairro" required>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label>Cidade / UF</label>
+                                    <input type="text" id="chkCity" required placeholder="São Paulo / SP">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagamento -->
+                        <div class="checkout-step" style="margin-top: 30px;">
+                            <h3
+                                style="margin-bottom: 15px; font-size: 1.1rem; padding-bottom: 10px; border-bottom: 1px solid #333;">
+                                <i class="fa-solid fa-credit-card"
+                                    style="margin-right: 8px; color: var(--primary-color);"></i> 3. Forma de Pagamento
+                            </h3>
+                            <div class="payment-methods-selector payment-selector-grid">
+                                <label class="payment-method-option active">
+                                    <input type="radio" name="paymentMethod" value="pix" checked>
+                                    <div class="payment-method-content">
+                                        <i class="fa-brands fa-pix" style="color: #32bcad;"></i>
+                                        <span>PIX</span>
+                                    </div>
+                                </label>
+                                <label class="payment-method-option">
+                                    <input type="radio" name="paymentMethod" value="credit">
+                                    <div class="payment-method-content">
+                                        <i class="fa-regular fa-credit-card" style="color: #00a4e0;"></i>
+                                        <span>Cartão (Em até 12x)</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Credit Card Details (hidden by default) -->
+                            <div id="creditCardForm"
+                                style="display: none; margin-top: 20px; background: #111; padding: 20px; border-radius: 8px; border: 1px solid #222;">
+                                <div class="form-group">
+                                    <label>Número do Cartão</label>
+                                    <input type="text" name="cardnumber" id="cc-number" autocomplete="cc-number"
+                                        placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric">
+                                </div>
+                                <div class="form-group-row">
+                                    <div class="form-group flex-2">
+                                        <label>Nome no Cartão</label>
+                                        <input type="text" name="ccname" id="cc-name" autocomplete="cc-name"
+                                            placeholder="Como impresso">
+                                    </div>
+                                    <div class="form-group flex-1">
+                                        <label>Validade</label>
+                                        <input type="text" name="cc-exp" id="cc-exp" autocomplete="cc-exp"
+                                            placeholder="MM/AA" maxlength="5">
+                                    </div>
+                                    <div class="form-group flex-1">
+                                        <label>CVV</label>
+                                        <input type="text" name="cvc" id="cc-csc" autocomplete="cc-csc"
+                                            placeholder="123" maxlength="4" inputmode="numeric">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Parcelamento</label>
+                                    <select id="installmentsSelect"
+                                        style="width: 100%; padding: 12px; background: #1a1a1a; border: 1px solid #333; color: #fff; border-radius: 4px; outline: none;">
+                                        <!-- Injected by JS -->
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div id="pixInstructions"
+                                style="display: block; margin-top: 20px; padding: 20px; background: rgba(50, 188, 173, 0.1); border: 1px solid rgba(50, 188, 173, 0.3); border-radius: 8px; text-align: center;">
+                                <i class="fa-brands fa-pix"
+                                    style="font-size: 2.5rem; color: #32bcad; margin-bottom: 10px;"></i>
+                                <p style="font-size: 0.95rem; color: #ddd; line-height: 1.5;">Ao finalizar a compra, um
+                                    QR Code e um código "Copia e Cola" serão gerados para você efetuar o pagamento
+                                    seguro pelo seu aplicativo do banco.</p>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="checkout-summary-section"
+                    style="background: #111; padding: 25px; border-radius: 8px; border: 1px solid #222; align-self: start; position: sticky; top: 0;">
+                    <h3
+                        style="margin-bottom: 20px; font-size: 1.2rem; border-bottom: 1px solid #333; padding-bottom: 10px;">
+                        Resumo do Pedido</h3>
+
+                    <div class="checkout-items" id="checkoutItemsContainer"
+                        style="max-height: 250px; overflow-y: auto; margin-bottom: 20px; padding-right: 5px;">
+                        <!-- Injected by JS -->
+                    </div>
+
+                    <div class="checkout-totals"
+                        style="border-top: 1px solid #333; padding-top: 15px; font-size: 0.95rem;">
+                        <div class="totals-row"
+                            style="display: flex; justify-content: space-between; margin-bottom: 10px; color: #aaa;">
+                            <span>Subtotal</span>
+                            <span id="chkSubtotal">R$ 0,00</span>
+                        </div>
+                        <div class="totals-row"
+                            style="display: flex; justify-content: space-between; margin-bottom: 10px; color: #aaa;">
+                            <span>Frete (Expresso)</span>
+                            <span style="color: #FFD700;">A combinar</span>
+                        </div>
+                        <div class="totals-row discount-row" id="chkDiscountRow"
+                            style="display: flex; justify-content: space-between; margin-bottom: 15px; color: #32bcad;">
+                            <span>Desconto PIX (5%)</span>
+                            <span id="chkDiscount">- R$ 0,00</span>
+                        </div>
+                        <div class="totals-row grand-total"
+                            style="display: flex; justify-content: space-between; border-top: 1px dashed #444; padding-top: 15px; font-size: 1.2rem; font-weight: 800; color: #fff;">
+                            <span>Total</span>
+                            <span id="chkGrandTotal">R$ 0,00</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-confirm-purchase" id="btnConfirmPurchase"
+                        style="width: 100%; background: #25d366; color: #fff; border: none; padding: 15px; font-size: 1.1rem; font-weight: 800; text-transform: uppercase; border-radius: 4px; cursor: pointer; margin-top: 25px; transition: 0.3s;">
+                        <i class="fa-solid fa-check" style="margin-right: 5px;"></i> Finalizar Compra
+                    </button>
+                    <div class="secure-checkout-badge"
+                        style="text-align: center; margin-top: 15px; font-size: 0.75rem; color: #666; display: flex; align-items: center; justify-content: center; gap: 5px;">
+                        <i class="fa-solid fa-shield-halved"></i> Transação criptografada ponta-a-ponta
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal-overlay" style="z-index: 10002;">
+        <div class="modal-content"
+            style="max-width: 450px; text-align: center; padding: 40px 30px; background: #0f0f0f; border: 1px solid #333; max-height: 90vh; overflow-y: auto;">
+            <div class="success-icon"
+                style="width: 70px; height: 70px; border-radius: 50%; background: rgba(37, 211, 102, 0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; border: 2px solid #25d366;">
+                <i class="fa-solid fa-check" style="font-size: 35px; color: #25d366;"></i>
+            </div>
+            <h2 style="margin-bottom: 10px; color: #fff; font-size: 1.8rem;">Pedido Realizado!</h2>
+            <p style="color: #aaa; margin-bottom: 25px; line-height: 1.5; font-size: 0.95rem;">Obrigado por escolher a
+                <strong>Artigo de Grife</strong>!
+            </p>
+
+            <div id="pixPaymentDetails"
+                style="display: none; background: #1a1a1a; padding: 20px; border-radius: 8px; margin-bottom: 25px; border: 1px dashed #32bcad;">
+                <h4 style="color: #32bcad; margin-bottom: 15px;"><i class="fa-brands fa-pix"></i> Escaneie o QR Code
+                </h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=00020126360014BR.GOV.BCB.PIX0114+55119999999995204000053039865802BR5915Artigo+De+Grife6008Brasilia62070503***6304"
+                    alt="QR Code PIX"
+                    style="width: 150px; height: 150px; margin: 0 auto 15px auto; border-radius: 8px; border: 4px solid #fff;">
+                <p style="font-size: 0.85rem; color: #888; margin-bottom: 10px;">Ou copie o código PIX abaixo:</p>
+                <div style="display: flex; gap: 10px;">
+                    <input type="text"
+                        value="00020126360014BR.GOV.BCB.PIX0114+55119999999995204000053039865802BR5915Artigo+De+Grife6008Brasilia62070503***6304"
+                        id="pixCodeInput" readonly
+                        style="flex: 1; padding: 10px; background: #111; border: 1px solid #333; color: #fff; border-radius: 4px; font-size: 0.8rem;">
+                    <button id="btnCopyPix"
+                        style="background: var(--primary-color); border: none; padding: 0 15px; border-radius: 4px; cursor: pointer; color: #000; font-weight: bold;"
+                        title="Copiar PIX"><i class="fa-regular fa-copy"></i></button>
+                </div>
+            </div>
+
+            <div class="order-number"
+                style="background: #111; padding: 15px; border-radius: 8px; margin-bottom: 25px; border: 1px solid #222;">
+                <span
+                    style="display: block; font-size: 0.85rem; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px;">Número
+                    do Pedido</span>
+                <strong style="font-size: 1.5rem; color: var(--primary-color);" id="successOrderNumber">#AG0000</strong>
+            </div>
+
+            <p style="font-size: 0.85rem; color: #ddd; margin-bottom: 15px;">Para acompanharmos o envio e confirmarmos
+                tudo, envie o seu pedido direto para o nosso WhatsApp!</p>
+            <button class="btn" id="btnSendToWhatsApp"
+                style="width: 100%; padding: 15px; font-size: 1.1rem; background: #25d366; color: #fff; border: none; cursor: pointer; border-radius: 4px; font-weight: bold;"><i
+                    class="fa-brands fa-whatsapp" style="margin-right: 8px; font-size: 1.3rem;"></i>Enviar para
+                WhatsApp</button>
+            <button class="btn" id="btnContinueShopping"
+                style="width: 100%; padding: 15px; font-size: 1rem; background: transparent; border: 1px solid #333; color: #fff; margin-top: 10px; cursor: pointer; border-radius: 4px;"><i
+                    class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i>Voltar para Loja</button>
+        </div>
+    </div>
+
+    <!-- Info Modal -->
+    <div id="infoModal" class="modal-overlay" style="z-index: 10005;">
+        <div class="modal-content" style="max-width: 450px; text-align: center; padding: 40px 30px; background: #0f0f0f; border: 1px solid #333; position: relative; border-radius: 12px; box-shadow: 0 15px 40px rgba(0,0,0,0.8);">
+            <button class="modal-close" id="closeInfoModalBtn" style="position: absolute; top: 15px; right: 15px; background: none; border: none; color: #fff; font-size: 1.2rem; cursor: pointer; transition: 0.3s;"><i class="fa-solid fa-xmark"></i></button>
+            <div id="infoModalIconContainer" style="width: 70px; height: 70px; border-radius: 50%; background: rgba(255, 215, 0, 0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; border: 2px solid var(--primary-color);">
+                <!-- Icon Injected via JS -->
+            </div>
+            <h2 id="infoModalTitle" style="margin-bottom: 15px; color: #fff; font-size: 1.6rem; letter-spacing: -0.5px;">Título</h2>
+            <p id="infoModalText" style="color: #aaa; margin-bottom: 25px; line-height: 1.6; font-size: 0.95rem;">Texto explicativo.</p>
+            <button class="btn" id="btnInfoModalAction" style="width: 100%; padding: 12px; font-size: 1rem; border-radius: 6px; cursor: pointer;">Entendi</button>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button class="close-cart" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItemsContainer">
+            <!-- Items will be injected here -->
+            <div class="empty-cart-msg">Seu carrinho está vazio.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout" id="btnCheckout"
+                style="background: var(--primary-color); color: #000; border: none;">
+                <i class="fa-solid fa-lock"></i> Finalizar Compra Segura
+            </button>
+        </div>
+    </div>
+
+    <!-- Favorites Sidebar -->
+    <div class="cart-overlay" id="favoritesOverlay"></div>
+    <div class="cart-sidebar" id="favoritesSidebar">
+        <div class="cart-header">
+            <h2>Seus Favoritos</h2>
+            <button class="close-cart" id="closeFavoritesBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="favoritesItemsContainer">
+            <!-- Items will be injected here -->
+            <div class="empty-cart-msg">Sua lista de desejos está vazia.</div>
+        </div>
+    </div>
+
+    <!-- Mobile Drawer (Nav + Filters) -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <h2><i class="fa-solid fa-bars" style="margin-right: 10px; color: var(--primary-color);"></i> MENU</h2>
+            <button class="close-drawer" id="closeDrawerBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-content">
+            <div class="drawer-section">
+                <ul class="drawer-links">
+                    <li><a href="#inicio" class="drawer-nav-link"><i class="fa-solid fa-house" style="margin-right:10px; width:20px; text-align:center;"></i>INÍCIO</a></li>
+                    <li><a href="#produtos" class="drawer-nav-link" data-special-filter="lancamentos"><i class="fa-solid fa-rocket" style="margin-right:10px; width:20px; text-align:center;"></i>LANÇAMENTOS</a></li>
+                    <li><a href="#produtos" class="drawer-nav-link" data-special-filter="oferta"><i class="fa-solid fa-tag" style="margin-right:10px; width:20px; text-align:center;"></i>OFERTAS</a></li>
+                    <li><a href="#produtos" class="drawer-nav-link" data-special-filter="maisVendido"><i class="fa-solid fa-fire" style="margin-right:10px; width:20px; text-align:center;"></i>MAIS VENDIDOS</a></li>
+                </ul>
+            </div>
+
+            <div id="mobileFiltersContainer">
+                <!-- Sidebar contents will be cloned here on mobile -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Initialize AOS globally so it doesn't fail if modules are blocked -->
+    <script>
+        // Log warning in console if opened directly via file:// protocol
+        if (window.location.protocol === 'file:') {
+            console.warn('Aviso: O site foi aberto via protocolo file://. Navegadores bloqueiam ES Modules locais por segurança. Use um servidor local (como Live Server) ou uma hospedagem online (HTTP/HTTPS).');
+        }
+
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50
+        });
+    </script>
+
+    <!-- Main JS -->
+    <script type="module" src="js/main.js?v=1.0.3"></script>
+    <script type="module" src="js/hero-effect.js"></script>
+
+    <!-- Back to Top -->
+    <a href="#" id="back-to-top" aria-label="Voltar ao topo">
+      <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <!-- Premium JS (defer, not module — must work on file:// protocol) -->
+    <script src="js/premium.js" defer></script>
+
+    <!-- Safety fallback: dismiss loader after 5s even if JS modules fail -->
+    <script>
+        setTimeout(function() {
+            var loader = document.getElementById('premium-loader');
+            if (loader && !loader.classList.contains('loaded')) {
+                loader.classList.add('loaded');
+                setTimeout(function() { loader.style.display = 'none'; document.body.style.overflow = ''; }, 900);
+            }
+        }, 5000);
+    </script>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/5561993677151?text=Olá, gostaria de tirar uma dúvida!" target="_blank" class="floating-whatsapp" style="position: fixed; bottom: 25px; right: 25px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 35px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); z-index: 1000; transition: transform 0.3s ease; text-decoration: none !important; border: none !important;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" title="Fale Conosco via WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>

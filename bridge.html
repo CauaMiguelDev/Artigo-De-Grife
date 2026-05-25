@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Artigo de Grife — Origin Bridge</title>
+    <script>
+        // Secure communication bridge for cross-origin localStorage sharing
+        window.addEventListener('message', (e) => {
+            // Only allow communication from localhost/127.0.0.1
+            if (!e.origin.includes('localhost') && !e.origin.includes('127.0.0.1')) {
+                return;
+            }
+
+            const { type, key, value } = e.data;
+
+            if (type === 'WRITE') {
+                try {
+                    localStorage.setItem(key, value);
+                    // Dispatch event for any other storefront tabs open on port 5500
+                    window.dispatchEvent(new StorageEvent('storage', { key, newValue: value }));
+                    
+                    // Reply success
+                    e.source.postMessage({ type: 'WRITE_SUCCESS', key }, e.origin);
+                } catch (err) {
+                    console.error('Bridge write error:', err);
+                    e.source.postMessage({ type: 'WRITE_ERROR', key, error: err.message }, e.origin);
+                }
+            } else if (type === 'READ') {
+                try {
+                    const data = localStorage.getItem(key);
+                    e.source.postMessage({ type: 'READ_RESPONSE', key, value: data }, e.origin);
+                } catch (err) {
+                    console.error('Bridge read error:', err);
+                    e.source.postMessage({ type: 'READ_ERROR', key, error: err.message }, e.origin);
+                }
+            }
+        });
+        
+        // Listen to storage changes on port 5500 origin and pipe them to parent admin dashboard in real-time
+        window.addEventListener('storage', (e) => {
+            if (e.key === 'ag_reviews' || e.key === 'ag_site_products') {
+                window.parent.postMessage({
+                    type: 'STORAGE_UPDATE',
+                    key: e.key,
+                    value: e.newValue
+                }, '*');
+            }
+        });
+
+        // Notify parent admin that bridge is fully loaded and ready
+        window.addEventListener('load', () => {
+            window.parent.postMessage({ type: 'BRIDGE_READY' }, '*');
+        });
+    </script>
+</head>
+<body style="background: transparent; margin: 0; padding: 0;"></body>
+</html>
